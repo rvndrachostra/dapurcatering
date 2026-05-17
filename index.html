@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dapoer Catering 85 — Santapan Lezat yang Selalu Dirindukan</title>
+  <meta name="description" content="Dapoer Catering 85 — Layanan catering premium profesional di Bogor. Catering karyawan, meal box, event catering. CV Berkah Sentosa Madani." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- LOADING SCREEN -->
+  <div id="loader" class="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">DC<span>85</span></div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- SCROLL TO TOP -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"></polyline></svg>
+  </button>
+
+  <!-- WHATSAPP FLOAT -->
+  <a href="https://wa.me/6208111113030" target="_blank" class="wa-float" aria-label="Chat WhatsApp">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <!-- ======================== NAVBAR ======================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-mark">DC</span>
+        <span class="logo-text">Dapoer Catering <em>85</em></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#tentang" class="nav-link">Tentang</a></li>
+        <li><a href="#layanan" class="nav-link">Layanan</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#team" class="nav-link">Team</a></li>
+        <li><a href="#kontak" class="nav-link">Kontak</a></li>
+      </ul>
+      <a href="https://wa.me/6208111113030" class="btn-nav" target="_blank">Pesan Sekarang</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ======================== HERO ======================== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1555244162-803834f70033?w=1800&q=80" alt="Catering Premium" class="hero-img" loading="eager" />
+      <div class="hero-overlay"></div>
+      <div class="hero-blur-orb orb-1"></div>
+      <div class="hero-blur-orb orb-2"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge reveal-up">
+        <span class="badge-dot"></span>
+        Trusted Catering Service · Bogor
+      </div>
+      <h1 class="hero-title reveal-up delay-1">
+        Santapan Lezat<br />
+        <em>yang Selalu</em><br />
+        Dirindukan
+      </h1>
+      <p class="hero-sub reveal-up delay-2">
+        Layanan catering premium untuk perusahaan, acara keluarga,<br class="hide-mobile" />
+        dan kebutuhan spesial dengan kualitas terbaik.
+      </p>
+      <div class="hero-actions reveal-up delay-3">
+        <a href="#menu" class="btn-primary">Lihat Menu</a>
+        <a href="#kontak" class="btn-ghost">Hubungi Kami</a>
+      </div>
+      <div class="hero-stats reveal-up delay-4">
+        <div class="stat">
+          <span class="stat-num" data-target="5">0</span><span class="stat-unit">+</span>
+          <span class="stat-label">Tahun Pengalaman</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="21">0</span>
+          <span class="stat-label">Profesional Tim</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="12">0</span><span class="stat-unit">+</span>
+          <span class="stat-label">Klien Korporat</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ======================== MARQUEE ======================== -->
+  <div class="marquee-wrapper">
+    <div class="marquee-track">
+      <span>Catering Karyawan</span><span class="mx">✦</span>
+      <span>Meal Box Premium</span><span class="mx">✦</span>
+      <span>Snack Box</span><span class="mx">✦</span>
+      <span>Event Catering</span><span class="mx">✦</span>
+      <span>Pengantaran Langsung</span><span class="mx">✦</span>
+      <span>Paket Korporat</span><span class="mx">✦</span>
+      <span>Catering Karyawan</span><span class="mx">✦</span>
+      <span>Meal Box Premium</span><span class="mx">✦</span>
+      <span>Snack Box</span><span class="mx">✦</span>
+      <span>Event Catering</span><span class="mx">✦</span>
+      <span>Pengantaran Langsung</span><span class="mx">✦</span>
+      <span>Paket Korporat</span><span class="mx">✦</span>
+    </div>
+  </div>
+
+  <!-- ======================== ABOUT ======================== -->
+  <section class="about" id="tentang">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual reveal-left">
+          <div class="about-img-wrap">
+            <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=800&q=80" alt="Chef profesional" loading="lazy" />
+            <div class="about-img-accent"></div>
+          </div>
+          <div class="about-card-float glass-card">
+            <div class="float-icon">🏆</div>
+            <div>
+              <strong>Berpengalaman</strong>
+              <span>5+ Tahun Melayani</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-text reveal-right">
+          <div class="section-label">Tentang Kami</div>
+          <h2 class="section-title">Mitra Terpercaya<br /><em>Kebutuhan Kuliner Anda</em></h2>
+          <p class="about-desc">
+            DAPOER CATERING 85 bergerak dalam bidang Jasa Catering (Food Service) di Bogor sejak 5 tahun yang lalu. Berada di bawah naungan <strong>CV Berkah Sentosa Madani</strong>, kami beralamat di Sungai Asahan 83 Taman Venesia Sentul City Bogor.
+          </p>
+          <p class="about-desc">
+            Kami hadir sebagai mitra bisnis terpercaya dalam memenuhi kebutuhan event personal maupun event publik — mulai dari catering perumahan, lembaga pendidikan, pemerintahan, hingga perusahaan.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-item reveal-up">
+              <div class="h-icon">✓</div>
+              <div>
+                <strong>Higienis & Bersih</strong>
+                <span>Standar kebersihan dan nilai gizi terjaga</span>
+              </div>
+            </div>
+            <div class="highlight-item reveal-up delay-1">
+              <div class="h-icon">✓</div>
+              <div>
+                <strong>Tim Profesional</strong>
+                <span>21 tenaga ahli kompeten di bidangnya</span>
+              </div>
+            </div>
+            <div class="highlight-item reveal-up delay-2">
+              <div class="h-icon">✓</div>
+              <div>
+                <strong>Harga Terjangkau</strong>
+                <span>Kualitas premium dengan harga bersahabat</span>
+              </div>
+            </div>
+            <div class="highlight-item reveal-up delay-3">
+              <div class="h-icon">✓</div>
+              <div>
+                <strong>Pengiriman Cepat</strong>
+                <span>Armada logistik siap melayani wilayah Bogor</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== VISI MISI ======================== -->
+  <section class="visi-misi" id="visimisi">
+    <div class="vm-bg-image">
+      <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1800&q=80" alt="Fine dining" loading="lazy" />
+      <div class="vm-overlay"></div>
+    </div>
+    <div class="container">
+      <div class="section-header center reveal-up">
+        <div class="section-label light">Nilai Kami</div>
+        <h2 class="section-title light">Visi & Misi</h2>
+      </div>
+      <div class="vm-grid">
+        <div class="vm-card glass-card reveal-up delay-1">
+          <div class="vm-icon">◈</div>
+          <h3>Visi</h3>
+          <p>Menjadi yang terbaik dalam pelayanan Jasa Catering profesional, bisa dipercaya dan dapat diandalkan.</p>
+        </div>
+        <div class="vm-card glass-card reveal-up delay-2">
+          <div class="vm-icon">◉</div>
+          <h3>Misi</h3>
+          <ul class="vm-list">
+            <li>Memberikan pelayanan terbaik sesuai SOP dan Perjanjian Kerjasama (PKS)</li>
+            <li>Mengutamakan kebersihan, nilai gizi makanan, dan kesehatan pelanggan</li>
+            <li>Menjadi mitra kerja yang menjalankan kerjasama berdasarkan komitmen dan saling menguntungkan</li>
+            <li>Menjaga kualitas makanan secara konsisten di setiap layanan</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== SERVICES ======================== -->
+  <section class="services" id="layanan">
+    <div class="container">
+      <div class="section-header center reveal-up">
+        <div class="section-label">Apa yang Kami Tawarkan</div>
+        <h2 class="section-title">Ruang Lingkup<br /><em>Layanan</em></h2>
+        <p class="section-desc">Solusi lengkap catering untuk berbagai kebutuhan Anda — dari kantor hingga acara spesial.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal-up">
+          <div class="svc-icon-wrap"><span class="svc-icon">🍱</span></div>
+          <h3>Catering Karyawan</h3>
+          <p>Makan siang dan malam berkualitas untuk mendukung produktivitas karyawan perusahaan Anda.</p>
+          <div class="svc-arrow">→</div>
+        </div>
+        <div class="service-card reveal-up delay-1">
+          <div class="svc-icon-wrap"><span class="svc-icon">📦</span></div>
+          <h3>Meal Box</h3>
+          <p>Kemasan makanan lengkap dan higienis, siap antar ke lokasi pelanggan kapan pun dibutuhkan.</p>
+          <div class="svc-arrow">→</div>
+        </div>
+        <div class="service-card reveal-up delay-2">
+          <div class="svc-icon-wrap"><span class="svc-icon">🧁</span></div>
+          <h3>Snack Box</h3>
+          <p>Ragam snack premium untuk rapat, seminar, pelatihan, dan kegiatan korporat lainnya.</p>
+          <div class="svc-arrow">→</div>
+        </div>
+        <div class="service-card reveal-up delay-3">
+          <div class="svc-icon-wrap"><span class="svc-icon">🎉</span></div>
+          <h3>Event Catering</h3>
+          <p>Layanan catering lengkap untuk acara keluarga, pernikahan, gathering, dan event publik.</p>
+          <div class="svc-arrow">→</div>
+        </div>
+        <div class="service-card reveal-up delay-1">
+          <div class="svc-icon-wrap"><span class="svc-icon">🚚</span></div>
+          <h3>Pengantaran Langsung</h3>
+          <p>Armada pengiriman handal memastikan makanan tiba tepat waktu dalam kondisi terbaik.</p>
+          <div class="svc-arrow">→</div>
+        </div>
+        <div class="service-card reveal-up delay-2">
+          <div class="svc-icon-wrap"><span class="svc-icon">🏢</span></div>
+          <h3>Paket Korporat</h3>
+          <p>Paket kerjasama eksklusif untuk perusahaan dan lembaga dengan harga kompetitif.</p>
+          <div class="svc-arrow">→</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== MENU ======================== -->
+  <section class="menu-section" id="menu">
+    <div class="container">
+      <div class="section-header center reveal-up">
+        <div class="section-label">Sajian Pilihan</div>
+        <h2 class="section-title">Menu Paket<br /><em>Korporat</em></h2>
+        <p class="section-desc">Pilihan menu lengkap dan bervariasi untuk memenuhi selera seluruh karyawan.</p>
+      </div>
+      <div class="menu-filters reveal-up delay-1">
+        <button class="filter-btn active" data-filter="all">Semua</button>
+        <button class="filter-btn" data-filter="nasi">Aneka Nasi</button>
+        <button class="filter-btn" data-filter="protein">Protein</button>
+        <button class="filter-btn" data-filter="sayur">Sayur</button>
+        <button class="filter-btn" data-filter="soto">Soto</button>
+        <button class="filter-btn" data-filter="pendamping">Pendamping</button>
+        <button class="filter-btn" data-filter="minuman">Buah & Jus</button>
+      </div>
+      <div class="menu-grid" id="menuGrid">
+        <!-- NASI -->
+        <div class="menu-card reveal-up" data-category="nasi">
+          <div class="menu-img-wrap">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=500&q=75" alt="Nasi Putih" loading="lazy" />
+            <div class="menu-overlay"><span>Nasi Putih</span></div>
+          </div>
+          <div class="menu-info">
+            <span class="menu-cat">Aneka Nasi</span>
+            <h4>Nasi Putih & Timbel</h4>
+            <p>Nasi putih pulen, nasi timbel, goreng, tutug, uduk, kuning</p>
+          </div>
+        </div>
+        <!-- PROTEIN -->
+        <div class="menu-card reveal-up delay-1" data-category="protein">
+          <div class="menu-img-wrap">
+            <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=500&q=75" alt="Ikan Gurame" loading="lazy" />
+            <div class="menu-overlay"><span>Olahan Ikan</span></div>
+          </div>
+          <div class="menu-info">
+            <span class="menu-cat">Olahan Protein</span>
+            <h4>Ikan Gurame & Nila</h4>
+            <p>Goreng, bakar, asam manis, pecak — segar pilihan terbaik</p>
+          </div>
+        </div>
+        <div class="menu-card reveal-up delay-2" data-category="protein">
+          <div class="menu-img-wrap">
+            <img src="https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=500&q=75" alt="Ayam" loading="lazy" />
+            <div class="menu-overlay"><span>Olahan Daging & Ayam</span></div>
+          </div>
+          <div class="menu-info">
+            <span class="menu-cat">Olahan Protein</span>
+            <h4>Daging & Ayam</h4>
+            <p>Beragam olahan daging sapi dan ayam pilihan setiap hari</p>
+          </div>
+        </div>
+        <div class="menu-card reveal-up delay-1" data-category="protein">
+          <div class="menu-img-wrap">
+            <img src="https://images.unsplash.com/photo-1559847844-5315695dadae?w=500&q=75" alt="Seafood" loading="lazy" />
+            <div class="menu-overlay"><span>Udang & Cumi</span></div>
+          </div>
+          <div class="menu-info">
+            <span class="menu-cat">Olahan Protein</span>
+            <h4>Udang & Cumi</h4>
+            <p>Tepung crispy, asam manis segar — favorit di setiap meja makan</p>
+          </div>
+        </div>
+        <!-- SAYUR -->
+        <div class="menu-card reveal-up" data-category="sayur">
+          <div class="menu-img-wrap">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500&q=75" alt="Sayur Asem" loading="lazy" />
+            <div class="menu-overlay"><span>Sayur Asem</span></div>
+          </div>
+          <div class="menu-info">
+            <span class="menu-cat">Aneka Sayur</span>
+            <h4>Sayur Asem & Cap Cay</h4>
+            <p>Cap cay, sayur asem, cah brokoli, lodeh, tumis, sop segar</p>
+          </div>
+        </div>
+        <!-- SOTO -->
+        <div class="menu-card reveal-up delay-1" data-category="soto">
+          <div class="menu-img-wrap">
+            <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=500&q=75" alt="Soto" loading="lazy" />
+            <div class="menu-overlay"><span>Soto Iga</span></div>
+          </div>
+          <div class="menu-info">
+            <span class="menu-cat">Olahan Soto</span>
+            <h4>Soto Iga & Betawi</h4>
+            <p>Soto iga, Betawi, Bandung, Bogor, rawon, sop buntut, tomyam</p>
+          </div>
+        </div>
+        <!-- PENDAMPING -->
+        <div class="menu-card reveal-up delay-2" data-category="pendamping">
+          <div class="menu-img-wrap">
+            <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=500&q=75" alt="Pendamping" loading="lazy" />
+            <div class="menu-overlay"><span>Aneka Pendamping</span></div>
+          </div>
+          <div class="menu-info">
+            <span class="menu-cat">Pendamping</span>
+            <h4>Tahu, Tempe & Parkedel</h4>
+            <p>Kerupuk, emping, keredok/pecel, telor belado dan dadar</p>
+          </div>
+        </div>
+        <!-- MINUMAN -->
+        <div class="menu-card reveal-up" data-category="minuman">
+          <div class="menu-img-wrap">
+            <img src="https://images.unsplash.com/photo-1546173159-315724a31696?w=500&q=75" alt="Jus" loading="lazy" />
+            <div class="menu-overlay"><span>Aneka Minuman</span></div>
+          </div>
+          <div class="menu-info">
+            <span class="menu-cat">Buah & Jus</span>
+            <h4>Jus Segar & Buah</h4>
+            <p>Jus jeruk, jambu, lemon tea, es campur, puding, buah segar</p>
+          </div>
+        </div>
+        <!-- NASI tambahan -->
+        <div class="menu-card reveal-up delay-1" data-category="nasi">
+          <div class="menu-img-wrap">
+            <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=500&q=75" alt="Nasi Goreng" loading="lazy" />
+            <div class="menu-overlay"><span>Nasi Goreng</span></div>
+          </div>
+          <div class="menu-info">
+            <span class="menu-cat">Aneka Nasi</span>
+            <h4>Nasi Goreng Premium</h4>
+            <p>Nasi goreng spesial dengan bumbu rempah pilihan dapur kami</p>
+          </div>
+        </div>
+      </div>
+      <div class="menu-cta reveal-up">
+        <p>Menu bervariasi setiap hari untuk menjaga selera karyawan Anda</p>
+        <a href="https://wa.me/6208111113030" class="btn-primary" target="_blank">Minta Daftar Menu Lengkap</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== PROCESS ======================== -->
+  <section class="process" id="proses">
+    <div class="container">
+      <div class="section-header center reveal-up">
+        <div class="section-label">Cara Kerja Kami</div>
+        <h2 class="section-title">Prosedur<br /><em>Layanan</em></h2>
+      </div>
+      <div class="process-timeline">
+        <div class="timeline-line"></div>
+        <div class="process-step reveal-up">
+          <div class="step-num">01</div>
+          <div class="step-content">
+            <div class="step-icon">📋</div>
+            <h3>Konsultasi</h3>
+            <p>Kami mengirimkan gambaran daftar menu dan harga via WhatsApp atau Email sesuai kebutuhan Anda.</p>
+          </div>
+        </div>
+        <div class="process-step reveal-up delay-1">
+          <div class="step-num">02</div>
+          <div class="step-content">
+            <div class="step-icon">📄</div>
+            <h3>Penawaran</h3>
+            <p>Jika disetujui, kami menyampaikan proposal resmi dan surat penawaran yang komprehensif.</p>
+          </div>
+        </div>
+        <div class="process-step reveal-up delay-2">
+          <div class="step-num">03</div>
+          <div class="step-content">
+            <div class="step-icon">🍽️</div>
+            <h3>Test Food</h3>
+            <p>Setelah Surat Persetujuan Kerjasama diterima, dilaksanakan "Test Food" di tempat yang disepakati.</p>
+          </div>
+        </div>
+        <div class="process-step reveal-up delay-3">
+          <div class="step-num">04</div>
+          <div class="step-content">
+            <div class="step-icon">🤝</div>
+            <h3>Kerjasama</h3>
+            <p>Penandatanganan Surat Perjanjian Kerjasama (PKS) resmi oleh kedua belah pihak.</p>
+          </div>
+        </div>
+        <div class="process-step reveal-up delay-4">
+          <div class="step-num">05</div>
+          <div class="step-content">
+            <div class="step-icon">🚚</div>
+            <h3>Pengiriman</h3>
+            <p>Layanan catering berjalan reguler dengan pengiriman tepat waktu dan kualitas terjaga.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== TEAM ======================== -->
+  <section class="team" id="team">
+    <div class="container">
+      <div class="section-header center reveal-up">
+        <div class="section-label">Orang-orang Hebat</div>
+        <h2 class="section-title">Tim <em>Kami</em></h2>
+        <p class="section-desc">21 profesional berdedikasi siap melayani Anda dengan sepenuh hati.</p>
+      </div>
+      <div class="team-grid">
+        <div class="team-card reveal-up">
+          <div class="team-avatar" style="background: linear-gradient(135deg, #D4A373, #8B5E3C);">
+            <span>HH</span>
+          </div>
+          <div class="team-info">
+            <h4>Herry Hasanuddin</h4>
+            <span class="team-role">Chief Executive Officer</span>
+            <p>Memimpin visi dan arah strategis Dapoer Catering 85 menuju pelayanan terbaik.</p>
+          </div>
+          <div class="team-social">
+            <a href="tel:08111113030" aria-label="Phone">📞</a>
+            <a href="mailto:berkahsentosa.office805@gmail.com" aria-label="Email">✉</a>
+          </div>
+        </div>
+        <div class="team-card reveal-up delay-1">
+          <div class="team-avatar" style="background: linear-gradient(135deg, #8B5E3C, #D4A373);">
+            <span>ML</span>
+          </div>
+          <div class="team-info">
+            <h4>Mila Lesmana</h4>
+            <span class="team-role">General Manager</span>
+            <p>Mengkoordinasikan operasional dan memastikan standar layanan terpenuhi.</p>
+          </div>
+          <div class="team-social">
+            <a href="tel:08561866610" aria-label="Phone">📞</a>
+            <a href="mailto:Milals500500@gmail.com" aria-label="Email">✉</a>
+          </div>
+        </div>
+        <div class="team-card reveal-up delay-2">
+          <div class="team-avatar" style="background: linear-gradient(135deg, #4A3728, #D4A373);">
+            <span>VK</span>
+          </div>
+          <div class="team-info">
+            <h4>Vicky</h4>
+            <span class="team-role">Event Organizer</span>
+            <p>Mengelola eksekusi event dan memastikan setiap acara berjalan sempurna.</p>
+          </div>
+          <div class="team-social">
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="LinkedIn">💼</a>
+          </div>
+        </div>
+        <div class="team-card reveal-up delay-3">
+          <div class="team-avatar" style="background: linear-gradient(135deg, #D4A373, #4A3728);">
+            <span>AJ</span>
+          </div>
+          <div class="team-info">
+            <h4>Ajat</h4>
+            <span class="team-role">Senior Cook</span>
+            <p>Chef berpengalaman yang memastikan cita rasa terbaik di setiap sajian.</p>
+          </div>
+          <div class="team-social">
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="LinkedIn">💼</a>
+          </div>
+        </div>
+        <div class="team-card reveal-up delay-1">
+          <div class="team-avatar" style="background: linear-gradient(135deg, #6B4F3A, #D4A373);">
+            <span>IR</span>
+          </div>
+          <div class="team-info">
+            <h4>Irma</h4>
+            <span class="team-role">Marketing</span>
+            <p>Membangun relasi pelanggan dan mengembangkan jaringan bisnis catering.</p>
+          </div>
+          <div class="team-social">
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="LinkedIn">💼</a>
+          </div>
+        </div>
+        <div class="team-card reveal-up delay-2">
+          <div class="team-avatar" style="background: linear-gradient(135deg, #D4A373, #6B4F3A);">
+            <span>ZK</span>
+          </div>
+          <div class="team-info">
+            <h4>Zaky</h4>
+            <span class="team-role">Finance & Administrasi</span>
+            <p>Mengelola keuangan dan administrasi perusahaan secara profesional.</p>
+          </div>
+          <div class="team-social">
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="LinkedIn">💼</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== GALLERY ======================== -->
+  <section class="gallery" id="galeri">
+    <div class="container">
+      <div class="section-header center reveal-up">
+        <div class="section-label">Galeri</div>
+        <h2 class="section-title">Momen <em>Terbaik</em></h2>
+      </div>
+      <div class="gallery-masonry">
+        <div class="gallery-item tall reveal-up">
+          <img src="https://images.unsplash.com/photo-1555244162-803834f70033?w=600&q=75" alt="Catering event" loading="lazy" />
+          <div class="gallery-overlay"><span>Event Catering</span></div>
+        </div>
+        <div class="gallery-item reveal-up delay-1">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=75" alt="Fine dining" loading="lazy" />
+          <div class="gallery-overlay"><span>Sajian Premium</span></div>
+        </div>
+        <div class="gallery-item reveal-up delay-2">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&q=75" alt="Makanan" loading="lazy" />
+          <div class="gallery-overlay"><span>Menu Pilihan</span></div>
+        </div>
+        <div class="gallery-item tall reveal-up delay-1">
+          <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=600&q=75" alt="Chef" loading="lazy" />
+          <div class="gallery-overlay"><span>Tim Profesional</span></div>
+        </div>
+        <div class="gallery-item reveal-up delay-3">
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&q=75" alt="Sayur segar" loading="lazy" />
+          <div class="gallery-overlay"><span>Bahan Segar</span></div>
+        </div>
+        <div class="gallery-item reveal-up delay-2">
+          <img src="https://images.unsplash.com/photo-1607877742574-a7d9a7449af3?w=600&q=75" alt="Meal box" loading="lazy" />
+          <div class="gallery-overlay"><span>Meal Box</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== TESTIMONIAL ======================== -->
+  <section class="testimonials" id="testimoni">
+    <div class="container">
+      <div class="section-header center reveal-up">
+        <div class="section-label">Kata Mereka</div>
+        <h2 class="section-title">Kepercayaan <em>Pelanggan</em></h2>
+      </div>
+      <div class="testi-slider-wrap reveal-up delay-1">
+        <div class="testi-track" id="testiTrack">
+          <div class="testi-card glass-card">
+            <div class="testi-stars">★★★★★</div>
+            <p>"Pelayanan sangat memuaskan, makanan selalu tepat waktu dan rasanya konsisten lezat. Karyawan kami sangat puas dengan layanan Dapoer Catering 85."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">YBM</div>
+              <div>
+                <strong>YBM PLN</strong>
+                <span>Klien Korporat · Bogor</span>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card glass-card">
+            <div class="testi-stars">★★★★★</div>
+            <p>"Sudah bermitra lebih dari 2 tahun. Standar kebersihan dan kualitas gizi makanan selalu terjaga. Rekomendasi utama untuk catering korporat!"</p>
+            <div class="testi-author">
+              <div class="testi-avatar">PLN</div>
+              <div>
+                <strong>PLN Insurance</strong>
+                <span>Klien Korporat · Bogor</span>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card glass-card">
+            <div class="testi-stars">★★★★★</div>
+            <p>"Harga terjangkau dengan kualitas yang tidak mengecewakan. Menu bervariasi setiap hari sehingga mahasiswa kami tidak bosan. Sangat profesional!"</p>
+            <div class="testi-author">
+              <div class="testi-avatar">UIK</div>
+              <div>
+                <strong>Univ. Ibn Khaldun</strong>
+                <span>Klien Akademik · Bogor</span>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card glass-card">
+            <div class="testi-stars">★★★★★</div>
+            <p>"Tim yang ramah dan responsif. Setiap permintaan khusus selalu dipenuhi dengan cepat. Layanan catering terbaik di Bogor versi kami."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">GWF</div>
+              <div>
+                <strong>Gelora Wakaf Foundation</strong>
+                <span>Klien Korporat · Bogor</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-controls">
+          <button class="testi-btn" id="testiPrev" aria-label="Previous">←</button>
+          <div class="testi-dots" id="testiDots"></div>
+          <button class="testi-btn" id="testiNext" aria-label="Next">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== CLIENTS ======================== -->
+  <section class="clients" id="klien">
+    <div class="container">
+      <div class="section-header center reveal-up">
+        <div class="section-label">Dipercaya Oleh</div>
+        <h2 class="section-title">Pelanggan yang<br /><em>Telah Kami Layani</em></h2>
+      </div>
+      <div class="clients-grid reveal-up delay-1">
+        <div class="client-chip">YBM PLN</div>
+        <div class="client-chip">PLN Insurance</div>
+        <div class="client-chip">Gelora Wakaf Foundation</div>
+        <div class="client-chip">Muara Istiqomah</div>
+        <div class="client-chip">Univ. Ibn Khaldun Bogor</div>
+        <div class="client-chip">BKsPPI</div>
+        <div class="client-chip">Sahabat Subuh</div>
+        <div class="client-chip">Yayasan Al I'tisham</div>
+        <div class="client-chip">IPHI</div>
+        <div class="client-chip">Masjid Jami Al Huda</div>
+        <div class="client-chip">Komunitas & Perorangan</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== CONTACT ======================== -->
+  <section class="contact" id="kontak">
+    <div class="container">
+      <div class="section-header center reveal-up">
+        <div class="section-label">Mari Bekerjasama</div>
+        <h2 class="section-title">Hubungi <em>Kami</em></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <strong>Alamat</strong>
+              <p>Sungai Asahan 83 Taman Venesia<br />Sentul City Bogor, Jawa Barat</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div>
+              <strong>Herry Hasanuddin (CEO)</strong>
+              <p><a href="tel:08111113030">08111113030</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📱</div>
+            <div>
+              <strong>Mila Lesmana (GM)</strong>
+              <p><a href="tel:08561866610">08561866610</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">✉</div>
+            <div>
+              <strong>Email</strong>
+              <p><a href="mailto:berkahsentosa.office805@gmail.com">berkahsentosa.office805@gmail.com</a></p>
+            </div>
+          </div>
+          <div class="contact-map">
+            <div class="map-placeholder">
+              <span>📍</span>
+              <p>Sentul City, Bogor<br />Jawa Barat</p>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-wrap reveal-right">
+          <div class="contact-form glass-card">
+            <h3>Kirim Pesan</h3>
+            <p>Isi formulir berikut dan tim kami akan menghubungi Anda segera.</p>
+            <div class="form-group">
+              <input type="text" id="fname" placeholder="Nama Lengkap" required />
+              <label for="fname">Nama Lengkap</label>
+            </div>
+            <div class="form-group">
+              <input type="text" id="fcompany" placeholder="Nama Perusahaan" />
+              <label for="fcompany">Nama Perusahaan</label>
+            </div>
+            <div class="form-group">
+              <input type="tel" id="fphone" placeholder="Nomor WhatsApp" required />
+              <label for="fphone">Nomor WhatsApp</label>
+            </div>
+            <div class="form-group">
+              <select id="fservice">
+                <option value="" disabled selected>Pilih Layanan</option>
+                <option>Catering Karyawan</option>
+                <option>Meal Box</option>
+                <option>Snack Box</option>
+                <option>Event Catering</option>
+                <option>Paket Korporat</option>
+              </select>
+              <label for="fservice">Layanan</label>
+            </div>
+            <div class="form-group">
+              <textarea id="fmessage" rows="4" placeholder="Pesan / Kebutuhan Anda"></textarea>
+              <label for="fmessage">Pesan</label>
+            </div>
+            <button class="btn-primary full" id="sendBtn" type="button">Kirim via WhatsApp</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="logo-mark">DC</span>
+            <span class="logo-text">Dapoer Catering <em>85</em></span>
+          </div>
+          <p>Santapan lezat yang selalu dirindukan. Layanan catering premium di Bogor sejak 5 tahun.</p>
+          <p class="footer-legal">CV Berkah Sentosa Madani</p>
+        </div>
+        <div class="footer-links">
+          <h5>Navigasi</h5>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#tentang">Tentang</a></li>
+            <li><a href="#layanan">Layanan</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#team">Team</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h5>Layanan</h5>
+          <ul>
+            <li><a href="#layanan">Catering Karyawan</a></li>
+            <li><a href="#layanan">Meal Box</a></li>
+            <li><a href="#layanan">Snack Box</a></li>
+            <li><a href="#layanan">Event Catering</a></li>
+            <li><a href="#layanan">Paket Korporat</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h5>Kontak</h5>
+          <p>📞 08111113030 (CEO)</p>
+          <p>📱 08561866610 (GM)</p>
+          <p>✉ berkahsentosa.office805@gmail.com</p>
+          <p>📍 Sentul City, Bogor</p>
+          <div class="footer-social">
+            <a href="https://wa.me/6208111113030" target="_blank" aria-label="WhatsApp" class="social-btn">WA</a>
+            <a href="mailto:berkahsentosa.office805@gmail.com" aria-label="Email" class="social-btn">@</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Dapoer Catering 85 · CV Berkah Sentosa Madani. All rights reserved.</p>
+        <p>Dibuat dengan ❤ untuk pelayanan terbaik</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
